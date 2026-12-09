@@ -1,0 +1,21 @@
+CREATE TABLE students (
+    id INT NOT NULL GENERATED ALWAYS AS IDENTITY
+       (START WITH 1, INCREMENT BY 1),
+    name VARCHAR(100),
+    email VARCHAR(100),
+    course VARCHAR(50),
+    semester INT,
+    PRIMARY KEY (id)
+);
+
+INSERT INTO students
+(name, email, course, semester)
+VALUES ('Rahul', 'rahul@gmail.com', 'MCA', 1);
+
+INSERT INTO students
+(name, email, course, semester)
+VALUES ('Arun', 'arun@gmail.com', 'MCA', 2);
+
+INSERT INTO students
+(name, email, course, semester)
+VALUES ('Priya', 'priya@gmail.com', 'MCA', 3);
